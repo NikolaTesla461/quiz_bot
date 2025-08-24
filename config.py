@@ -1,0 +1,2 @@
+API_TOKEN = '8472875504:AAGFfUbHqKa7K6P_FB6YI_JotD_wf8uzjF4'
+DB_NAME = 'quiz_bot.db'
